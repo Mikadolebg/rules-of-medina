@@ -1,0 +1,692 @@
+<!--paths:a68e0f84786d-->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="481.89" height="680.315" viewBox="0 0 481.89 680.315">
+<defs>
+<path id="font_1_208" d="@184"/>
+<clipPath id="clip_2">
+<path transform="matrix(1,0,0,-1,0,680.315)" d="M0 0H481.89V680.315H0Z"/>
+</clipPath>
+<g id="mask_3_contents">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<g>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,680.315)" d="M481.706 .1887H964.706V681.189H481.706Z"/>
+</clipPath>
+<g clip-path="url(#clip_4)">
+</g>
+</g>
+</g>
+<mask id="mask_3" mask-type="luminance">
+<use xlink:href="#mask_3_contents"/>
+</mask>
+<clipPath id="clip_5">
+<path transform="matrix(1,0,0,-1,0,680.315)" d="M481.706 .1887H964.706V681.189H481.706Z"/>
+</clipPath>
+<clipPath id="clip_6">
+<path transform="matrix(1,0,0,-1,0,680.315)" d="M45.796 41.208H437.658V639.106H45.796Z"/>
+</clipPath>
+<clipPath id="clip_7">
+<path transform="matrix(1,0,0,-1,0,680.315)" d="M0 0H481.89V680.315H0Z"/>
+</clipPath>
+<g id="mask_8_contents">
+<rect x="0" y="0" width="100%" height="100%" fill="white"/>
+<g>
+<clipPath id="clip_9">
+<path transform="matrix(1,0,0,-1,0,680.315)" d="M474.706 .1887H983.706V684.189H474.706Z"/>
+</clipPath>
+<g clip-path="url(#clip_9)">
+</g>
+</g>
+</g>
+<mask id="mask_8" mask-type="luminance">
+<use xlink:href="#mask_8_contents"/>
+</mask>
+<clipPath id="clip_10">
+<path transform="matrix(1,0,0,-1,0,680.315)" d="M474.706 .1887H983.706V684.189H474.706Z"/>
+</clipPath>
+</defs>
+<g>
+<use xlink:href="#font_1_208" transform="matrix(12,0,0,-12,238.0612,646.6414)" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,0,680.315)" d="M.5 .5H481.39V678.752H.5Z" fill="#ffffff"/>
+<g clip-path="url(#clip_2)">
+<path transform="matrix(1,0,0,-1,0,680.315)" d="M481.89 1.063H963.78V679.252H481.89Z" fill="#ffffff"/>
+<g mask="url(#mask_3)">
+<g>
+<g clip-path="url(#clip_5)">
+</g>
+</g>
+</g>
+</g>
+<path transform="matrix(1,0,0,-1,0,680.315)" d="M.5 .5H481.889V679.815H.5Z" fill="#ffffff"/>
+<g clip-path="url(#clip_6)">
+<path transform="matrix(1,0,0,-1,71.0453,600.8302)" d="@185" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,600.8302)" d="@186" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,590.8701)" d="@187" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,610.7907)" d="@188" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,574.7634)" d="@189" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,574.7634)" d="@190" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,564.803)" d="@191" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,584.7238)" d="@192" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,548.6955)" d="@193" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,548.6955)" d="@194" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,538.7351)" d="@187" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,558.6559)" d="@188" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,522.6284)" d="@195" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,522.6284)" d="@190" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,512.6679)" d="@196" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,532.5888)" d="@192" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,496.5606)" d="@197" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,496.5606)" d="@186" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,486.6002)" d="@187" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,506.5218)" d="@188" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,470.4943)" d="@189" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,470.4943)" d="@190" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,460.5339)" d="@196" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,480.4547)" d="@192" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,444.4264)" d="@198" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,444.4264)" d="@199" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,434.466)" d="@187" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,454.3876)" d="M0 0C0 1.072 .979 1.5 1.528 1.5 2.076 1.5 3.055 1.089 3.055 0 3.055-1.09 2.054-1.5 1.528-1.5 1.002-1.5 0-1.084 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,418.3593)" d="@200" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,418.3593)" d="@190" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,408.3989)" d="@196" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,428.3197)" d="@192" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,392.2915)" d="@201" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,392.2915)" d="@202" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,382.331)" d="@203" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,402.2527)" d="M0 0C0 1.072 .979 1.5 1.528 1.5 2.076 1.5 3.055 1.089 3.055 0 3.055-1.09 2.054-1.5 1.528-1.5 1.002-1.5 0-1.085 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,366.2243)" d="@204" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,366.2243)" d="@190" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,356.264)" d="@196" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,376.1856)" d="@205" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,340.1573)" d="@206" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,340.1573)" d="@207" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,330.1969)" d="@191" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,350.1185)" d="M0 0C0 1.072 .979 1.5 1.528 1.5 2.076 1.5 3.055 1.089 3.055 0 3.055-1.09 2.054-1.5 1.528-1.5 1.002-1.5 0-1.085 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,314.0902)" d="@208" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,314.0902)" d="@194" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,304.1298)" d="@191" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,324.0506)" d="@209" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,288.0231)" d="@210" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,288.0231)" d="@194" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,278.0619)" d="@191" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,297.9835)" d="@209" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,261.9553)" d="@210" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,261.9553)" d="@194" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,251.9948)" d="@196" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,271.9156)" d="@209" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,235.8880)" d="@211" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,235.8880)" d="@194" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,225.9277)" d="@196" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,245.8494)" d="M0 0C0 1.072 .979 1.5 1.528 1.5 2.076 1.5 3.055 1.089 3.055 0 3.055-1.09 2.054-1.5 1.528-1.5 1.002-1.5 0-1.084 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,209.8211)" d="@211" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,209.8211)" d="@194" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,199.8606)" d="@196" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,219.7815)" d="M0 0C0 1.072 .979 1.5 1.528 1.5 2.076 1.5 3.055 1.089 3.055 0 3.055-1.09 2.054-1.5 1.528-1.5 1.002-1.5 0-1.084 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,183.7532)" d="@212" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,183.7532)" d="@194" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,173.7928)" d="@196" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,193.7144)" d="M0 0C0 1.072 .979 1.5 1.528 1.5 2.076 1.5 3.055 1.089 3.055 0 3.055-1.09 2.054-1.5 1.528-1.5 1.002-1.5 0-1.085 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,157.6862)" d="@212" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,157.6862)" d="@194" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,147.7258)" d="@213" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,167.6474)" d="M0 0C0 1.072 .979 1.5 1.528 1.5 2.076 1.5 3.055 1.089 3.055 0 3.055-1.09 2.054-1.5 1.528-1.5 1.002-1.5 0-1.085 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,131.6190)" d="@214" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,131.6190)" d="@215" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,121.6586)" d="@213" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,141.5795)" d="M0 0C0 1.072 .979 1.5 1.528 1.5 2.076 1.5 3.055 1.089 3.055 0 3.055-1.09 2.054-1.5 1.528-1.5 1.002-1.5 0-1.085 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,105.552)" d="@214" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,105.552)" d="@215" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,95.5908)" d="@213" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,115.5123)" d="M0 0C0 1.072 .979 1.5 1.528 1.5 2.076 1.5 3.055 1.089 3.055 0 3.055-1.09 2.054-1.5 1.528-1.5 1.002-1.5 0-1.085 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,71.0453,79.4841)" d="@216" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6439,79.4841)" d="@217" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,67.4066,69.5236)" d="@213" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.4066,89.4453)" d="@218" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,84.1747,66.4506)" d="@219" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,84.1747,42.0571)" d="@220" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,94.2085,62.8134)" d="@221" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,74.1409,62.8134)" d="@222" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,110.4332,66.4506)" d="@223" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,110.4332,42.0571)" d="@224" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,120.467,62.8134)" d="@221" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,100.3995,62.8134)" d="@222" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,136.6917,66.4506)" d="@219" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,136.6917,42.0571)" d="@220" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,146.7255,62.8134)" d="@225" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,126.658,62.8134)" d="@222" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,162.9502,66.4506)" d="@226" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,162.9502,42.0571)" d="@224" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,172.984,62.8134)" d="@221" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,152.9165,62.8134)" d="@222" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,189.2087,66.4506)" d="@227" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,189.2087,42.0571)" d="@220" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,199.2425,62.8134)" d="@225" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,179.175,62.8134)" d="@228" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,215.4672,66.4506)" d="@226" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,215.4672,42.0571)" d="@229" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,225.501,62.8134)" d="@221" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,205.4335,62.8134)" d="@222" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,241.7265,66.4506)" d="@230" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,241.7265,42.0571)" d="@231" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,251.7603,62.8134)" d="@232" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,231.692,62.8134)" d="@233" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,267.9843,66.4506)" d="@234" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,267.9843,42.0571)" d="@235" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,278.018,62.8134)" d="@236" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,257.9513,62.8134)" d="@237" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,294.2427,66.4506)" d="@238" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,294.2427,42.0571)" d="@239" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,304.2765,62.8134)" d="@240" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,284.209,62.8134)" d="@241" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,320.5021,66.4506)" d="@242" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,320.5021,42.0571)" d="@243" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,330.5358,62.8134)" d="@244" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,310.4683,62.8134)" d="@245" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,346.7606,66.4506)" d="@246" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,346.7606,42.0571)" d="@247" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,356.7943,62.8134)" d="@232" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,336.7268,62.8134)" d="@248" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,373.0182,66.4506)" d="@249" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,373.0182,42.0571)" d="@235" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,383.052,62.8134)" d="@236" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,362.9845,62.8134)" d="@241" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,399.2776,66.4506)" d="@250" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,399.2776,42.0571)" d="@251" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,409.3113,62.8134)" d="@252" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,389.2438,62.8134)" d="@222" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,79.4841)" d="@253" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,79.4841)" d="@254" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,89.4453)" d="@255" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,69.5236)" d="@256" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,105.552)" d="@253" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,105.552)" d="@254" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,115.5123)" d="@255" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,95.5908)" d="@256" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,131.6190)" d="@253" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,131.6190)" d="@257" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,141.5795)" d="@258" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,121.6586)" d="@256" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,157.6862)" d="@259" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,157.6862)" d="@257" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,167.6474)" d="@260" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,147.7258)" d="@256" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,183.7532)" d="@261" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,183.7532)" d="@262" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,193.7144)" d="@258" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,173.7928)" d="@256" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,209.8211)" d="@263" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,209.8211)" d="@262" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,219.7815)" d="@264" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,199.8606)" d="@256" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,235.8880)" d="@263" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,235.8880)" d="@262" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,245.8494)" d="@264" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,225.9277)" d="@256" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,261.9553)" d="@265" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,261.9553)" d="@262" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,271.9156)" d="@266" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,251.9948)" d="@256" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,288.0231)" d="@265" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,288.0231)" d="@262" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,297.9835)" d="@266" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,278.0619)" d="@256" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,314.0902)" d="@267" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,314.0902)" d="@262" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,324.0506)" d="@266" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,304.1298)" d="@256" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,340.1573)" d="@268" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,340.1573)" d="@269" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,350.1185)" d="@258" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,330.1969)" d="@256" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,366.2243)" d="@270" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,366.2243)" d="@262" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,376.1856)" d="@271" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,356.264)" d="@272" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,392.2915)" d="@273" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,392.2915)" d="@274" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,402.2527)" d="@258" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,382.331)" d="M0 0C0-1.072-.979-1.5-1.529-1.5-2.076-1.5-3.055-1.089-3.055 0-3.055 1.09-2.054 1.5-1.529 1.5-1.002 1.5 0 1.085 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,418.3593)" d="@275" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,418.3593)" d="@262" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,428.3197)" d="@271" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,408.3989)" d="@272" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,444.4264)" d="@276" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,444.4264)" d="@274" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,454.3876)" d="@277" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,434.466)" d="M0 0C0-1.072-.979-1.5-1.529-1.5-2.076-1.5-3.055-1.089-3.055 0-3.055 1.09-2.054 1.5-1.529 1.5-1.002 1.5 0 1.085 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,470.4943)" d="@278" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,470.4943)" d="@262" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,480.4547)" d="@279" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,460.5339)" d="@272" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,496.5606)" d="@276" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,496.5606)" d="@280" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,506.5218)" d="M0 0C0 1.072-.979 1.5-1.529 1.5-2.076 1.5-3.055 1.089-3.055 0-3.055-1.089-2.054-1.5-1.529-1.5-1.002-1.5 0-1.085 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,486.6002)" d="M0 0C0-1.072-.979-1.5-1.529-1.5-2.076-1.5-3.055-1.089-3.055 0-3.055 1.09-2.054 1.5-1.529 1.5-1.002 1.5 0 1.085 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,522.6284)" d="@281" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,522.6284)" d="@262" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,532.5888)" d="@279" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,512.6679)" d="@272" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,548.6955)" d="@282" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,548.6955)" d="@280" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,558.6559)" d="M0 0C0 1.072-.979 1.5-1.529 1.5-2.076 1.5-3.055 1.089-3.055 0-3.055-1.089-2.054-1.5-1.529-1.5-1.002-1.5 0-1.085 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,538.7351)" d="M0 0C0-1.072-.979-1.5-1.529-1.5-2.076-1.5-3.055-1.089-3.055 0-3.055 1.09-2.054 1.5-1.529 1.5-1.002 1.5 0 1.085 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,574.7634)" d="@281" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,574.7634)" d="@283" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,584.7238)" d="@279" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,564.803)" d="@272" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,412.4064,600.8302)" d="@284" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.8074,600.8302)" d="@285" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.0455,610.7907)" d="M0 0C0 1.072-.979 1.5-1.529 1.5-2.076 1.5-3.055 1.089-3.055 0-3.055-1.089-2.054-1.5-1.529-1.5-1.002-1.5 0-1.085 0 0" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,416.0455,590.8701)" d="@286" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,399.2776,613.8636)" d="@287" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,399.2776,638.2576)" d="@288" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,389.2438,617.5016)" d="@289" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,409.3113,617.5016)" d="@290" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,373.0182,613.8636)" d="@291" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,373.0182,638.2576)" d="@292" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,362.9845,617.5016)" d="@293" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,383.052,617.5016)" d="@294" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,346.7606,613.8636)" d="@295" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,346.7606,638.2576)" d="@296" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,336.7268,617.5016)" d="@297" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,356.7943,617.5016)" d="@298" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,320.5021,613.8636)" d="@299" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,320.5021,638.2576)" d="@300" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,310.4683,617.5016)" d="@301" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,330.5358,617.5016)" d="@302" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,294.2427,613.8636)" d="@303" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,294.2427,638.2576)" d="@304" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,284.209,617.5016)" d="@293" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,304.2765,617.5016)" d="@305" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,267.9843,613.8636)" d="@306" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,267.9843,638.2576)" d="@292" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,257.9513,617.5016)" d="@307" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,278.018,617.5016)" d="@308" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,241.7265,613.8636)" d="@309" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,241.7265,638.2576)" d="@310" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,231.692,617.5016)" d="@311" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,251.7603,617.5016)" d="@298" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,215.4672,613.8636)" d="@312" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,215.4672,638.2576)" d="@313" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,205.4335,617.5016)" d="@314" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,225.501,617.5016)" d="@302" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,189.2087,613.8636)" d="@315" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,189.2087,638.2576)" d="@316" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,179.175,617.5016)" d="@317" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,199.2425,617.5016)" d="@318" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,162.9502,613.8636)" d="@312" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,162.9502,638.2576)" d="@313" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,152.9165,617.5016)" d="@314" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,172.984,617.5016)" d="@302" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,136.6917,613.8636)" d="@319" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,136.6917,638.2576)" d="@316" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,126.658,617.5016)" d="@317" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,146.7255,617.5016)" d="@320" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,110.4332,613.8636)" d="@321" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,110.4332,638.2576)" d="@322" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,100.3995,617.5016)" d="@314" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,120.467,617.5016)" d="@302" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,84.1747,613.8636)" d="@323" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,84.1747,638.2576)" d="@316" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,74.1409,617.5016)" d="@314" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,94.2085,617.5016)" d="@302" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,47.4475,42.9403)" d="@324" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,66.7203,62.2598)" d="@325" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,66.4645,59.3087)" d="@326" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,67.7275,42.0756)" d="@327" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,46.6628,63.1342)" d="@328" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,435.9255,42.8610)" d="@329" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.5992,62.1265)" d="@330" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,419.5504,61.8720)" d="@331" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,436.7888,63.1334)" d="@332" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,415.7246,42.0756)" d="@333" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,436.0039,637.3754)" d="@334" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,416.7317,618.0555)" d="@335" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,416.9872,621.0054)" d="@336" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,415.7246,638.2386)" d="@337" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,436.7896,617.1812)" d="@338" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,47.5273,637.4542)" d="@339" fill="#383739"/>
+<path transform="matrix(1,0,0,-1,66.8529,618.1881)" d="@340" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,63.9014,618.443)" d="@341" fill="#231f20"/>
+<path transform="matrix(1,0,0,-1,46.6628,617.1812)" d="@342" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,67.7275,638.2395)" d="@343" fill="#505153"/>
+<path transform="matrix(1,0,0,-1,227.7695,300.5670)" d="@344" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,244.4211,300.3043)" d="@345" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,258.1521,301.9399)" d="@346" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,319.0353,301.1504)" d="@347" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,214.479,297.9932)" d="@348" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,327.4484,302.4062)" d="@349" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,356.692,302.0554)" d="@350" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,285.5552,301.2967)" d="@351" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,280.0036,301.3839)" d="@352" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,240.6235,301.5593)" d="@353" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,316.3775,302.4942)" d="@354" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,226.6306,302.5233)" d="@355" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,346.5831,306.3787)" d="@356" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,312.7829,303.1076)" d="@357" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,300.9223,305.3864)" d="@358" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,292.8302,303.3977)" d="@359" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,256.5751,303.5746)" d="@360" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,334.3434,305.4147)" d="@361" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,343.8372,319.3759)" d="@362" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,344.5688,304.1007)" d="@363" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,238.492,304.3342)" d="@364" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,327.9738,315.0817)" d="@365" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,247.6649,306.6995)" d="@366" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,287.0442,313.0082)" d="@367" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,306.9702,305.3864)" d="@368" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,356.9265,316.3375)" d="@369" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,318.7136,307.7508)" d="@370" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,280.1806,306.7868)" d="@371" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,233.8764,308.8312)" d="@372" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,313.6308,309.7662)" d="@373" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,244.3047,308.276)" d="@374" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,348.0146,308.1597)" d="@375" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,207.4716,310.5249)" d="@376" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,266.6242,310.9346)" d="@377" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,231.5097,310.9928)" d="@378" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,348.3072,312.3359)" d="@379" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,307.3202,310.4676)" d="@380" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,259.9927,314.9646)" d="@381" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,209.9427,313.2999)" d="@382" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,254.6464,314.6728)" d="@383" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,208.5685,316.2785)" d="@384" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,223.0368,314.9354)" d="@385" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,337.6438,317.9738)" d="@386" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,214.6512,320.9597)" d="@387" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,266.7713,318.1775)" d="@388" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,232.7359,319.0535)" d="@389" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,205.6699,324.6607)" d="@390" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,302.5276,321.5949)" d="@391" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,208.8684,319.434)" d="M0 0C-.003-.081 .048-.058 0-.116-.113-.139-.113 .024 0 0" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,148.3983,298.2017)" d="@392" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,164.4072,300.0409)" d="@393" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,193.9435,302.1444)" d="@394" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,184.8579,301.1512)" d="@395" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,179.9497,302.2607)" d="@396" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,139.5172,302.2316)" d="@397" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,164.5826,313.5051)" d="@398" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,199.0998,302.6995)" d="@399" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,130.7816,305.8834)" d="@400" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,128.9119,304.5678)" d="@401" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,192.6865,304.4223)" d="@402" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,171.594,307.7225)" d="@403" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,134.3463,309.2991)" d="@404" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,185.0333,310.2922)" d="@405" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,183.5144,308.8029)" d="@406" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,173.8436,308.3359)" d="@407" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,197.4112,310.7601)" d="@408" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,146.5577,316.1621)" d="@409" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,172.9787,318.0409)" d="@410" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,129.4163,316.7464)" d="@411" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,151.4457,319.8235)" d="@412" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,139.459,320.807)" d="@413" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,137.4721,319.7266)" d="@414" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,319.0353,311.2256)" d="@415" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,301.3604,308.0724)" d="@416" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,143.1393,312.4538)" d="@417" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,221.0499,297.4114)" d="@418" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,248.6575,309.4445)" d="@419" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,180.3878,313.2135)" d="@420" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,246.5292,338.0247)" d="@421" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,248.0868,350.9621)" d="@422" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,299.1828,328.8151)" d="@423" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,269.9311,329.548)" d="@424" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,289.5047,328.7286)" d="@425" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,262.779,332.3585)" d="@426" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,257.8369,332.3585)" d="@427" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,283.7187,329.0211)" d="@428" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,265.4651,328.5153)" d="@429" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,276.3298,331.1238)" d="@430" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,295.9406,330.7722)" d="@431" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,268.9966,331.3274)" d="@432" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,250.5401,331.3274)" d="@433" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,236.9513,329.5108)" d="@434" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,242.1084,330.0652)" d="@435" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,235.6952,331.788)" d="@436" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,240.4198,338.125)" d="@437" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,285.9391,345.346)" d="@438" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,283.5732,346.6599)" d="@439" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,280.4191,345.4349)" d="@440" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,273.6033,345.4349)" d="@441" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,300.9951,345.7848)" d="@442" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,290.4399,337.1100)" d="@443" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,255.8015,340.2227)" d="@444" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,261.6198,340.853)" d="@445" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,257.9678,342.9727)" d="@446" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,186.1436,333.5987)" d="@447" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,202.7526,327.9464)" d="@448" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,209.1513,330.4878)" d="@449" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,228.7242,329.6684)" d="@450" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,222.9398,329.9609)" d="@451" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,215.5484,332.0643)" d="@452" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,201.8756,331.0704)" d="@453" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,208.2161,332.2688)" d="@454" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,198.0781,333.9043)" d="@455" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,201.9928,337.3799)" d="@456" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,225.1603,346.2874)" d="@457" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,205.2649,342.7536)" d="@458" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,200.533,347.1633)" d="@459" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,222.7935,347.5997)" d="@460" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,219.6394,346.3746)" d="@461" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,212.8235,346.3746)" d="@462" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,186.5376,334.7307)" d="@463" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,187.1818,347.5997)" d="@464" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,228.6368,337.8753)" d="@465" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,190.9801,334.4013)" d="@466" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,194.5432,340.0086)" d="@467" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,145.357,228.6514)" d="@468" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,283.4258,245.8721)" d="@469" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,352.0811,226.3407)" d="@470" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,214.336,247.2124)" d="@471" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,213.6431,230.6118)" d="@472" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,297.0499,227.5336)" d="@473" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,256.9776,228.2271)" d="@474" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,277.4962,227.9302)" d="@475" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,199.2222,229.1767)" d="@476" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,309.6592,252.6924)" d="@477" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,162.439,233.7905)" d="@478" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,311.6124,230.8945)" d="@479" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,254.2755,233.482)" d="@480" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,204.9141,234.6499)" d="@481" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,286.0801,237.3306)" d="@482" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,322.0967,234.5977)" d="@483" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,243.0577,237.8965)" d="@484" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,164.8585,248.2124)" d="@485" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,339.1973,237.1279)" d="@486" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,139.6529,241.9439)" d="@487" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,350.3819,242.1817)" d="@488" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,189.6729,243.147)" d="@489" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,189.6124,242.8648)" d="@490" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,253.0303,245.4053)" d="@491" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,237.2173,249.5459)" d="@492" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,168.7559,255.0156)" d="@493" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,181.9141,255.4487)" d="@494" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,230.379,254.9175)" d="@495" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,154.502,261.231)" d="@496" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,286.2296,255.5830)" d="@497" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,198.418,259.8023)" d="@498" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,242.0982,257.8101)" d="@499" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,337.2774,257.2251)" d="@500" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,322.088,261.4136)" d="@501" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,348.6715,189.0356)" d="@502" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,370.0534,127.2652)" d="@503" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,180.2388,134.4433)" d="@504" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,275.6287,139.6409)" d="@505" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,346.0995,136.8004)" d="@506" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,125.2556,134.7116)" d="@507" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,251.8388,131.1771)" d="@508" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,166.895,152.0692)" d="@509" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,170.5923,131.0147)" d="@510" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,138.4386,131.4429)" d="@511" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,336.9355,136.7472)" d="@512" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,306.3888,143.4445)" d="@513" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,299.2609,137.2829)" d="@514" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,256.0502,148.8474)" d="@515" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,248.6015,149.4898)" d="@516" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,284.631,145.8009)" d="@517" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,198.1909,145.0510)" d="@518" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,327.0746,158.8732)" d="@519" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,159.1245,150.7302)" d="@520" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,126.1132,146.8190)" d="@521" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,221.9315,147.5690)" d="@522" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,309.0684,148.1580)" d="@523" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,353.6549,154.5872)" d="@524" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,298.94,155.0155)" d="@525" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,161.9108,153.9440)" d="@526" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,176.059,163.1052)" d="@527" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,206.7657,155.9262)" d="@528" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,283.3983,157.6942)" d="@529" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,265.7549,129.1156)" d="@530" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,135.8665,166.5880)" d="@531" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,122.4685,164.9799)" d="@532" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,348.1356,170.1774)" d="@533" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,152.5326,171.3564)" d="@534" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,265.0178,166.6947)" d="@535" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,327.2888,168.9984)" d="@536" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,222.8966,169.3734)" d="@537" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,122.2009,171.3564)" d="@538" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,204.1394,172.3730)" d="@539" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,301.2979,182.7132)" d="@540" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,255.9063,185.552)" d="@541" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,182.9718,188.2849)" d="@542" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,133.0261,194.2316)" d="@543" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,301.3513,208.3754)" d="@544" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,147.5493,201.9462)" d="@545" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,278.575,197.4462)" d="@546" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,191.0639,200.4991)" d="@547" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,212.0174,200.1783)" d="@548" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,342.4946,204.3537)" d="@549" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,197.2266,203.7136)" d="@550" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,229.9162,128.7649)" d="@551" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,247.1182,174.4627)" d="@552" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,220.6455,197.0712)" d="@553" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,301.9498,558.1151)" d="M0 0C-.88-.452-1.819-.857-2.535-1.415-2.604-.7-1.892-.46-1.239-.14-.737 .106-.313 .357 .04 .537 .274 .419 .051 .144 0 0" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,242.0679,544.1784)" d="@554" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,245.0953,545.6024)" d="@555" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,276.6695,544.4529)" d="@556" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,235.8238,544.9118)" d="@557" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,219.7203,545.0057)" d="@558" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,199.8941,545.1385)" d="@559" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,229.1715,545.1873)" d="@560" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,214.3922,553.8113)" d="@561" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,268.9156,554.0369)" d="@562" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,297.3638,545.9178)" d="@563" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,226.0953,555.3719)" d="@564" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,297.73,552.2537)" d="@565" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,284.3316,546.6092)" d="@566" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,299.4722,546.5164)" d="@567" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,209.941,546.6981)" d="@568" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,188.0543,551.7029)" d="@569" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,220.3121,547.0242)" d="@570" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,206.1334,554.9158)" d="@571" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,183.6031,547.8504)" d="@572" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,187.0914,549.6336)" d="@573" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,274.5572,548.8563)" d="@574" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,199.1578,550.2772)" d="@575" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,196.774,548.949)" d="@576" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,212.6031,549.6873)" d="@577" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,217.605,549.5936)" d="@578" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,215.7242,559.0008)" d="@579" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,194.5865,557.7371)" d="@580" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,208.3668,560.2352)" d="@581" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,220.1754,551.0106)" d="M0 0C-.377 .154-.686 .413-.918 .597-.706 1.387-.182 1.5 .502 1.013 .773 .521 .348 .146 0 0" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,294.0152,553.1248)" d="@582" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,201.1324,550.7868)" d="@583" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,198.2847,550.4158)" d="M0 0C.399-.151 .801-.3 1.102-.55 1.166-1.598 .156-1.407-.363-1.008-.396-.519-.11-.348 0 0" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,281.1187,552.2029)" d="@584" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,288.9664,553.4012)" d="@585" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,246.8394,553.3563)" d="@586" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,231.7867,555.1950)" d="@587" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,239.4488,557.1434)" d="@588" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,254.9175,556.8885)" d="@589" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,300.7164,556.1541)" d="@590" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,237.7437,557.1385)" d="@591" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,272.0797,555.8299)" d="@592" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,291.2984,555.8016)" d="@593" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,186.3531,555.8944)" d="@594" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,218.4322,557.9881)" d="@595" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,264.5972,557.4373)" d="@596" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,256.7066,558.2225)" d="M0 0C-.406-.056-.812 .182-1.104 .372-1.26 1.987 .99 .956 0 0" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,187.9849,557.7449)" d="@597" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,262.7642,557.575)" d="M0 0C.088-1.018-1.13-.842-1.517-.37-1.563 .799-.524 .358 0 0" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,206.0582,559.6033)" d="@598" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,247.8492,546.6541)" d="@599" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,317.6406,521.6756)" d="@600" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,306.3965,532.0487)" d="@601" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,282.9692,505.6569)" d="@602" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,289.0717,505.9862)" d="@603" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,272.9565,506.0731)" d="@604" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,263.4613,508.3699)" d="@605" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,254.8822,510.0672)" d="@606" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,259.7934,507.0828)" d="@607" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,301.183,507.6766)" d="@608" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,214.9565,507.7254)" d="@609" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,242.0776,507.8143)" d="@610" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,233.9565,508.0926)" d="@611" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,238.4526,508.0926)" d="@612" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,210.2279,508.1804)" d="@613" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,202.6127,508.2752)" d="@614" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,224.0903,508.5067)" d="@615" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,190.9076,510.7518)" d="@616" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,233.3578,511.535)" d="@617" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,280.0287,510.9862)" d="@618" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,250.6586,512.7254)" d="@619" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,264.6147,518.3709)" d="@620" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,302.2856,515.2059)" d="@621" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,250.6205,508.8455)" d="@622" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,280.4418,508.0184)" d="@623" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,227.7582,513.0975)" d="@624" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,294.7182,514.7508)" d="@625" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,192.2875,515.2059)" d="@626" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,203.8061,516.7243)" d="@627" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,248.4565,518.1824)" d="@628" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,225.1889,517.5945)" d="@629" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,242.0932,517.3221)" d="@630" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,178.5658,518.2752)" d="M0 0C.037-.033 .075-.049 .138-.049 .081-.117 .099-.256-.045-.231-.061-.127-.043-.057 0 0" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,292.4203,518.9705)" d="@631" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,276.9526,518.7362)" d="@632" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,261.0776,521.2147)" d="@633" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,256.4868,521.2654)" d="@634" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,235.7904,522.5516)" d="@635" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,288.5658,523.7409)" d="@636" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,200.4994,525.2547)" d="@637" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,185.1928,535.4969)" d="@638" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,249.9838,538.0965)" d="@639" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,282.2172,535.7567)" d="@640" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,219.5326,537.4129)" d="@641" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,220.4623,539.4793)" d="@642" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,254.5717,524.8387)" d="@643" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,215.4135,524.5672)" d="@644" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,273.686,512.8172)" d="@645" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,198.3901,527.2274)" d="@646" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,275.1645,528.242)" d="@647" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,190.8188,529.157)" d="@648" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,245.1518,531.7283)" d="@649" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,241.0697,533.5194)" d="@650" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,262.5336,533.2654)" d="@651" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,264.9779,535.1678)" d="@652" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,178.0766,511.1619)" d="@653" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,291.5014,538.9774)" d="@654" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,200.4106,536.2684)" d="M0 0C-.149-.191-.36 .01-.552 .043-.812 .02-.73-.358-1.101-.277-1.233 .45-.074 .768 0 0" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,200.4106,537.0965)" d="@655" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,203.9877,530.3953)" d="@656" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,248.2673,486.4422)" d="@657" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,235.6559,488.6345)" d="@658" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,248.0329,490.5145)" d="@659" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,237.0651,498.1922)" d="@660" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,237.3786,493.7264)" d="M0 0C-.594 .295-1.275 .5-1.802 .862-1.596 1.387-1.375 1.896-1.019 2.271 .325 2.225 1.349 .795 0 0" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,243.4108,501.7176)" d="M0 0C.54-1.846-1.911-1.716-3.212-1.959-3.165-1.222-2.76-.843-2.507-.314-1.504-.24-.878-.05 0 0" fill="#030404" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,-1,253.3278,492.0506)" d="M0 0C.54-1.846-1.912-1.716-3.212-1.959-3.165-1.222-2.76-.843-2.507-.314-1.504-.24-.878-.05 0 0" fill="#030404" fill-rule="evenodd"/>
+</g>
+<g clip-path="url(#clip_7)">
+<path transform="matrix(1,0,0,-1,0,680.315)" d="M481.89 1.063H963.78V679.252H481.89Z" fill="#ffffff"/>
+<g mask="url(#mask_8)">
+<g>
+<g clip-path="url(#clip_10)">
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>

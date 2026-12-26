@@ -1,12 +1,34 @@
 // Pages, sounds and data that were already opened stay available offline.
 // VERSION changes whenever a published file changes, so old sounds never mix with new timings.
-const VERSION = 'f8784379b731'
-const SHELL = ["./","./data/book.json","./manifest.webmanifest","./assets/am-CFig9Df_.js","./assets/az-LlIsXyxh.js","./assets/bn-B7YFkzow.js","./assets/bs-vKF5VEkX.js","./assets/de-YLiXuGkA.js","./assets/es-PbswB1ka.js","./assets/fa-Chwmn3VJ.js","./assets/fr-ibFC3ZPy.js","./assets/ha-BLRw8-1u.js","./assets/hi-DjZ02C1x.js","./assets/id-Ab3LaRrJ.js","./assets/index-3XtBYm_i.js","./assets/index-BzFmHc1P.css","./assets/it-BhJc5hbH.js","./assets/kk-DZy4ROix.js","./assets/ku-C5drWysf.js","./assets/ky-BIyEoN7x.js","./assets/ml-Bgt9cKwm.js","./assets/ms-CWbTioQt.js","./assets/nl-BnHUzQem.js","./assets/ps-BVIwEGs0.js","./assets/pt-CK6Nm8J3.js","./assets/readex-pro-arabic-wght-normal-DiwT_uOQ.woff2","./assets/readex-pro-latin-ext-wght-normal-CsYMu49W.woff2","./assets/readex-pro-latin-wght-normal--ekFhJJC.woff2","./assets/readex-pro-vietnamese-wght-normal-Do5Nl5oc.woff2","./assets/ru-Da2VDr1u.js","./assets/so-DwxwMJto.js","./assets/sq-DgmFN40m.js","./assets/sw-C4TABbgg.js","./assets/ta-DA2imY_B.js","./assets/tg-Bz9eQR9v.js","./assets/tr-BBLnqikX.js","./assets/ur-Bk1yzE9g.js","./assets/uz-B3kdu59H.js","./assets/web-7fqBfFKg.js","./assets/zh-BJV6D7Jg.js"]
+const VERSION = '4d799e5f62f9'
+const SHELL = ["./","./data/book.json","./manifest.webmanifest","./assets/am-DQjSVXuI.js","./assets/az-EYVp91_f.js","./assets/bn-CoJZiUvW.js","./assets/bs-BQk0QhwK.js","./assets/de-B38-Y_EL.js","./assets/es-4h-GHban.js","./assets/fa-DJoh1DQ0.js","./assets/fr-dq-WsOwD.js","./assets/ha-bER4cr1x.js","./assets/hi-BQYwEXZw.js","./assets/id-B-kDqj1s.js","./assets/index-CiL1h6Zh.js","./assets/index-Co9s972q.css","./assets/it-C5qAl3in.js","./assets/kk-DJs7Pk52.js","./assets/ku-CriwuJkH.js","./assets/ky-dTJ02Lrb.js","./assets/ml-DZPWy6wO.js","./assets/ms-D2ePzj68.js","./assets/nl-CpWswRLr.js","./assets/ps-CGaS32aO.js","./assets/pt-B1ohOBb7.js","./assets/readex-pro-arabic-wght-normal-DiwT_uOQ.woff2","./assets/readex-pro-latin-ext-wght-normal-CsYMu49W.woff2","./assets/readex-pro-latin-wght-normal--ekFhJJC.woff2","./assets/readex-pro-vietnamese-wght-normal-Do5Nl5oc.woff2","./assets/ru-D-9hhgMv.js","./assets/so-Ct8tOsg3.js","./assets/sq-Cuwm-SzT.js","./assets/sw-DYhdt1Na.js","./assets/ta-BAjUEpis.js","./assets/tg-l1gxAukj.js","./assets/tr-KybGmIpp.js","./assets/ur-Cl-Lp-cL.js","./assets/uz-BuEsIl2b.js","./assets/web-DwDTKNx0.js","./assets/zh-C5C5vIsp.js"]
 const CACHE = `qaidah-${VERSION}`
 const LASTING = /\/(pages|audio|icons|assets)\//
+/** Kept with the files while the page on screen is newer than this worker, whose own files are then too old for it. */
+const OUTDATED = './outdated'
+/** the browser may stop the worker at any time: it reads the mark again when it restarts */
+let outdated
+
+async function isOutdated(cache) {
+  outdated ??= !!(await cache.match(OUTDATED))
+  return outdated
+}
+
+async function setOutdated(cache, value) {
+  if ((await isOutdated(cache)) === value) return
+  outdated = value
+  await (value ? cache.put(OUTDATED, new Response('')) : cache.delete(OUTDATED)).catch((error) => console.warn('Not marked as outdated', error))
+}
+
+/**
+ * The host lets browsers reuse a file for ten minutes: just after a version is published, that would mix the two.
+ * A page can't be copied as a request, so it is asked for by its address.
+ */
+const fresh = (request) =>
+  request.mode === 'navigate' ? new Request(request.url, { cache: 'no-cache', redirect: 'manual' }) : new Request(request, { cache: 'no-cache' })
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()))
+  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL.map((url) => new Request(url, { cache: 'no-cache' })))).then(() => self.skipWaiting()))
 })
 
 self.addEventListener('activate', (event) => {
@@ -29,17 +51,24 @@ function keep(event, cache, response) {
 async function cacheFirst(event) {
   const cache = await caches.open(CACHE)
   const hit = await cache.match(event.request)
-  if (hit) return hit
-  const response = await fetch(event.request)
-  keep(event, cache, response)
-  return response
+  const old = await isOutdated(cache)
+  if (hit && !old) return hit
+  try {
+    const response = await fetch(fresh(event.request))
+    if (!old) keep(event, cache, response)
+    return response
+  } catch (error) {
+    if (hit) return hit
+    throw error
+  }
 }
 
 async function networkFirst(event) {
   const cache = await caches.open(CACHE)
   try {
-    const response = await fetch(event.request)
-    keep(event, cache, response)
+    const response = await fetch(fresh(event.request))
+    if (event.request.mode === 'navigate' && response.ok) await setOutdated(cache, !(await response.clone().text()).includes(VERSION))
+    if (!(await isOutdated(cache))) keep(event, cache, response)
     return response
   } catch (error) {
     const hit = await cache.match(event.request, { ignoreSearch: true })

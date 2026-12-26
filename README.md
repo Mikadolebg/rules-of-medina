@@ -1,5 +1,5 @@
-# Qaidah Madaniyyah, the website
+# Rules of Medina, the website
 
-Learn to read Arabic by tapping a letter and hearing it: **<https://mikadolebg.github.io/rules-of-medina/>**
+Learn to read Arabic by tapping a letter and hearing it: **<https://mikadolebg.github.io/rules-of-medina-website/>**
 
-This repository only holds the built files. The code, the Android app and the place to report a mistake are in [qaidah-madaniyyah](https://github.com/Mikadolebg/qaidah-madaniyyah).
+**Looking for the Android app?** It is in [rules-of-medina-app](https://github.com/Mikadolebg/rules-of-medina-app/releases/latest), with the code and the place to report a mistake. This repository only holds the built files of the website.
